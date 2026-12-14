@@ -1,7 +1,7 @@
 **Best with:** C and systems programming • Compilers and interpreters (LLVM IR, QBE, flex/bison, re2c/Lemon) • HPC (MPI malleability, OpenMP, LibMalleable) • Linux/POSIX API • Python, Bash, Lua  
 **Familiar with:** C++ (working on improving it) • Zig, Rust, Java, Scheme, Typst • Wayland, libffi, Make • Automation (GitHub Actions CI/CD)
 
-> 💡 **TL;DR** – I’m a Spanish CS engineering student who loves building the things other programs stand on: compilers, interpreters, and small C libraries.  
+> **TL;DR** – I’m a Spanish CS engineering student who loves building the things other programs stand on: compilers, interpreters, and small C libraries.  
 > Won **HackUDC 2026**, researching malleable **MPI** applications at USC, and co-authored a preprint on top-K selection up to **259× faster** than `qsort`. I publish everything as open source. Looking for a **225h curricular internship (Feb–Jun 2027)** and a **full-time compiler engineering role from July/Sep 2027**, anywhere in Europe.
 
 ---
